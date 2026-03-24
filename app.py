@@ -38,13 +38,12 @@ ShapeFactor4 = st.sidebar.number_input("ShapeFactor4", value=0.99)
 # 4. Create a Prediction Button
 if st.button("Predict Bean Class 🚀"):
     # Put inputs into a dataframe
-    input_data = pd.DataFrame([[Area, Perimeter, MajorAxisLength, MinorAxisLength, AspectRatio, Eccentricity, 
+   input_data = pd.DataFrame([[Area, Perimeter, MajorAxisLength, MinorAxisLength, AspectRatio, Eccentricity, 
                                 ConvexArea, EquivDiameter, Extent, Solidity, Roundness, Compactness, 
                                 ShapeFactor1, ShapeFactor2, ShapeFactor3, ShapeFactor4]], 
-                              columns=['Area', 'Perimeter', 'MajorAxisLength', 'MinorAxisLength', 'AspectRatio', 'Eccentricity', 
-                                       'ConvexArea', 'EquivDiameter', 'Extent', 'Solidity', 'Roundness', 'Compactness', 
+                              columns=['Area', 'Perimeter', 'MajorAxisLength', 'MinorAxisLength', 'AspectRation', 'Eccentricity', 
+                                       'ConvexArea', 'EquivDiameter', 'Extent', 'Solidity', 'roundness', 'Compactness', 
                                        'ShapeFactor1', 'ShapeFactor2', 'ShapeFactor3', 'ShapeFactor4'])
-    
     # --- APPLY THE EXACT SAME PREPROCESSING FROM TASK 4 ---
     
     # Log transform for right skew
